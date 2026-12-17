@@ -1,0 +1,6 @@
+[BUILDER make.fun e1 — Friendly Robot Bake, IMAGE $10]
+Builder, JANGAN bundle/submit. Slug: u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef. Verifikasi API competition(brief juri/rules image)/requirements/entry-fee/quota(0; berbayar/sosial→stop)/leaderboard zona+klaster.
+6 konsep gambar sudut berbeda, rank-drafts.py, pilih terkuat+paling beda klaster. Gambar PNG final (media tool/programatik), cp ke repo selama sesi, main.py stdlib baca PNG via __file__ (bukan base64) tulis entry.png exact ke $MAKEFUN_OUTPUT_DIR.
+Kit FRESH https://make.fun/c/<slug>/kit → ~/workspace/makefun/robotbake-e1-<rand4>-kitdl, init ~/workspace/makefun/robotbake-e1-<rand4>. Flag→karantina rebuild nol.
+Tulis→jalanin(cmp exact)→EDIT revisi→jalanin→commit. README 3 badge LIVE slug ter-link bounty, prompt.txt, repo baru shincanx/<unik>, gh-flow push/about/verify, guard PASS.
+Handoff judul/konsep/workdir/kitdir/repo/commit/ranking/zona/quota/guard/karantina.
